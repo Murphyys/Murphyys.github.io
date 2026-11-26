@@ -38,6 +38,14 @@ Static portfolio site on GitHub Pages (user site, served from `main`). No framew
 - Test with a local server (`python -m http.server`) at desktop and phone width; no horizontal scroll. Globe/demo fallback: `?nowebgl=1`.
   In the Claude desktop browser pane, rAF and IntersectionObserver pause while the pane is hidden — take screenshots to drive frames.
 
+## Credentials & access
+
+> What this project holds or uses, by name only (never values). Revoke from the last column. Every Murphyys repo can also be read (and have issues opened) by the dashboard's fine-grained PAT `hermes-dashboard` — see hermes-jobs. Adding or removing a secret → update this table in the same commit.
+
+| Credential | Kind | Stored where | Can do | Used by | Revoke / rotate at |
+|---|---|---|---|---|---|
+| `DISCORD_DEPLOY_WEBHOOK_URL` | Discord webhook | GitHub Actions secret (this repo) | post to #deploy_push-status | `deploy-notify.yml` | Discord #deploy_push-status → Integrations → Webhooks, then `gh secret set` (likely the same webhook as finance-app / home-bot) |
+
 ## Pending / Known issues
 
 
