@@ -40,19 +40,21 @@ Static portfolio site on GitHub Pages (user site, served from `main`). No framew
 
 ## Pending / Known issues
 
-- ✅ **#deploy_push-status notify (2026-10-16)** — `.github/workflows/deploy-notify.yml` on `workflow_run` of `pages-build-deployment` → Discord embed (same format as Finly/home-bot), secret `DISCORD_DEPLOY_WEBHOOK_URL`; first real embed confirmed by Ice 2026-10-16
 
-- ✅ Photos (2026-10-09/10): portrait + cutout on the hero disc; galleries for `legaltech` (1), `kushiro`, `comps`, `uec`, `thesis` (3),
-  `grad`, `paper1` (thumbnails on timeline cards, wrap, tap to enlarge); `og:image` set. Skipped on purpose: costume/mask party shots,
-  duplicates. Events without photos by design: `uni`, `job`, `itpe`, `masters`, `paper2`.
-- Degree name is **"IoT System and Information Engineering"** (no "s") — Ice confirmed 2026-10-10. The vault's LinkedIn copy still says
+- [ice] Degree name is **"IoT System and Information Engineering"** (no "s") — Ice confirmed 2026-10-10. The vault's LinkedIn copy still says
   "Systems"; fix it there when the LinkedIn update happens, along with the merged dual-degree Education entry, the TA and PindAI lines.
+- [ice] Demo clips: when Ice sends a link for cutkit / Home bot / Gmail digest / Second brain, set `video` on that build.
+- [ice] LinkedIn profile is outdated; update it, then consider a shorter custom URL and update `profile.linkedin`.
+- [ice] After ICECC submission (deadline 2026-10-15): set paper2 to "Submitted", replace its CV `citation` with the real title (Ice will send it), bump `cv.updated`.
+- [ice] ITC-CSCC DOI: badge → "Published", add DOI link to paper1 (timeline + CV).
+- [ice] Ice to review CV Skills. Full to-do list (incl. LinkedIn copy): vault `wiki/meta/2026-10-07-session-portfolio-website.md` § Pending.
+- [todo] Resume for employers (separate from academic CV).
+- [ice] ORCID (now) and Google Scholar (after the ITC-CSCC paper is on IEEE Xplore): add as `profile.orcid` / `profile.scholar` and show them in Contact.
+
+## Gotchas
+
+> Permanent rules and caveats moved out of Pending on 2026-11-26: they never close, so they don't belong on the dashboard's pending list.
+
 - Hero: Ice tried the "pop-out" variant (photo inside the disc) and reverted to the plain cutout — don't re-propose it.
 - YouTube: only the thesis presentation is linked; the two internship recordings and the channel stay in the vault by Ice's choice.
-- Demo clips: when Ice sends a link for cutkit / Home bot / Gmail digest / Second brain, set `video` on that build.
-- LinkedIn profile is outdated; update it, then consider a shorter custom URL and update `profile.linkedin`.
-- After ICECC submission (deadline 2026-10-15): set paper2 to "Submitted", replace its CV `citation` with the real title (Ice will send it), bump `cv.updated`.
-- ITC-CSCC DOI: badge → "Published", add DOI link to paper1 (timeline + CV).
-- Ice to review CV Skills. Full to-do list (incl. LinkedIn copy): vault `wiki/meta/2026-10-07-session-portfolio-website.md` § Pending.
-- Resume for employers (separate from academic CV).
-- ORCID (now) and Google Scholar (after the ITC-CSCC paper is on IEEE Xplore): add as `profile.orcid` / `profile.scholar` and show them in Contact.
+
