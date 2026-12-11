@@ -370,7 +370,7 @@
       "title": "Junior System Analyst",
       "short": "Pine Pacific, Bangkok.",
       "icon": "work",
-      "long": "My first full-time role. I turn internal requirements into UX/UI designs in Figma and the matching database design, hand both to the developers, and negotiate change requests along the way. I also write the SRS, SDS, architecture and role-matrix documents, and coordinate the HR and warehouse systems. On the side I mentor teams at an AWS × CP Group hackathon run by PindAI.",
+      "long": "My first full-time role. I turn internal requirements into UX/UI designs in Figma and the matching database design, hand both to the developers, and negotiate change requests along the way. I also write the SRS, SDS, architecture and role-matrix documents, and coordinate the HR and warehouse systems. On the side I mentor teams at an AWS × CP Group hackathon run by PindAI; the finalist team I facilitated won the Popular Vote award.,
       "cv": [
         {
           "section": "experience",
@@ -386,7 +386,7 @@
           "org": "PindAI",
           "place": "Bangkok",
           "dates": "2026 – present",
-          "detail": "AWS × CP Group hackathon: trained teams on AWS tooling and AI-agent skills across six themes."
+          "detail": "AWS × CP Group hackathon: trained teams on AWS tooling and AI-agent skills across six themes, then facilitated a finalist team that won the Popular Vote award at the final (Dec 2026)."
         }
       ]
     },
