@@ -67,3 +67,11 @@ python -m http.server 8000   # then open http://localhost:8000
 ```
 
 Opening `index.html` directly from disk will not load `journey.json` (browsers block `fetch` on `file://`).
+
+## Commit check (once per clone)
+
+```bash
+git config core.hooksPath tools/hooks
+```
+
+`tools/hooks/pre-commit` blocks a commit whose staged `*.json` (e.g. `journey.json`, `data/ips.json`) does not parse — a broken `journey.json` takes the whole site down (2026-12-11: a sed edit dropped a quote and the site broke for ~1 minute).

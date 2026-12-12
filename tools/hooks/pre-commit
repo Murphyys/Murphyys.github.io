@@ -1,0 +1,13 @@
+#!/bin/sh
+# Reject a commit whose staged JSON does not parse.
+# Enable once per clone: git config core.hooksPath tools/hooks
+# Why: 2026-12-11 a sed edit dropped a closing quote in journey.json and the
+# live site broke for ~1 minute because the commit/push were chained with ';'.
+status=0
+for f in $(git diff --cached --name-only --diff-filter=ACM -- '*.json'); do
+  if ! git show ":$f" | python -c "import json, sys; json.loads(sys.stdin.buffer.read())" 2>/dev/null; then
+    echo "pre-commit: $f is not valid JSON - fix it before committing" >&2
+    status=1
+  fi
+done
+exit $status
