@@ -48,12 +48,12 @@ Static portfolio site on GitHub Pages (user site, served from `main`). No framew
 
 ## Pending / Known issues
 
-- [ice] **Update LinkedIn:** the profile is outdated; update it (merged dual-degree Education entry, TA and PindAI lines; degree name is "IoT System and Information Engineering" with no "s" — Ice confirmed 2026-10-10, the vault's LinkedIn copy still says "Systems"; don't add the ICECC publication — withdrawn 2026-11-14), then consider a shorter custom URL and update `profile.linkedin`. Full to-do list: vault `wiki/meta/2026-10-07-session-portfolio-website.md` § Pending.
-- [ice] **Demo clips:** when Ice sends a link for cutkit / Home bot / Gmail digest / Second brain, set `video` on that build.
-- [ice] **ITC-CSCC on IEEE Xplore → DOI + Google Scholar:** once the paper is listed (expected mid-September, still not on Xplore/Crossref on 2026-12-10), paper1 badge → "Published" + DOI link (timeline + CV), then add `profile.scholar` and show it in Contact (ORCID is done, `1e4252c`).
-- [ice] **Review CV Skills.**
-- [todo] **Resume for employers** (separate from the academic CV).
-- [ice] **DC-HKNN accuracy figure on the site (2026-12-10):** `journey.json` quotes 2.225 m (thesis text + the `tools/export_ips.py` check), which comes from the notebook setup with the index leak; the clean RSSI-only result is ~3.9 m (vault `ICECC 2027` § Audit). Decide whether to change the number before the journal version is out.
+- [ice] P-znsc **Update LinkedIn:** the profile is outdated; update it (merged dual-degree Education entry, TA and PindAI lines; degree name is "IoT System and Information Engineering" with no "s" — Ice confirmed 2026-10-10, the vault's LinkedIn copy still says "Systems"; don't add the ICECC publication — withdrawn 2026-11-14), then consider a shorter custom URL and update `profile.linkedin`. Full to-do list: vault `wiki/meta/2026-10-07-session-portfolio-website.md` § Pending.
+- [ice] P-n2ye **Demo clips:** when Ice sends a link for cutkit / Home bot / Gmail digest / Second brain, set `video` on that build.
+- [ice] P-pyb4 **ITC-CSCC on IEEE Xplore → DOI + Google Scholar:** once the paper is listed (expected mid-September, still not on Xplore/Crossref on 2026-12-10), paper1 badge → "Published" + DOI link (timeline + CV), then add `profile.scholar` and show it in Contact (ORCID is done, `1e4252c`).
+- [ice] P-4pb6 **Review CV Skills.**
+- [todo] P-umxd **Resume for employers** (separate from the academic CV).
+- [ice] P-5yyp **DC-HKNN accuracy figure on the site (2026-12-10):** `journey.json` quotes 2.225 m (thesis text + the `tools/export_ips.py` check), which comes from the notebook setup with the index leak; the clean RSSI-only result is ~3.9 m (vault `ICECC 2027` § Audit). Decide whether to change the number before the journal version is out.
 
 ## Gotchas
 
